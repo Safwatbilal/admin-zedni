@@ -22,9 +22,9 @@ export function GradeBars({ stats }: { stats?: StudentStats }) {
             <div className="mb-1.5 flex items-baseline justify-between gap-2 text-sm">
               <span>{t(`grades.${grade}`)}</span>
               {stats ? (
-                <span className="tabular-nums">
+                <span className="flex items-baseline gap-1.5 tabular-nums">
                   <span className="font-bold">{formatNumber(locale, count)}</span>
-                  <span className="ms-1.5 text-muted-foreground">{sum ? Math.round((count / sum) * 100) : 0}%</span>
+                  <span className="text-muted-foreground">{sum ? Math.round((count / sum) * 100) : 0}%</span>
                 </span>
               ) : (
                 <Skeleton className="h-4 w-14" />

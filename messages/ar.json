@@ -21,23 +21,38 @@
     "hidePassword": "إخفاء كلمة المرور",
     "errors": {
       "invalidCredentials": "البريد الإلكتروني أو كلمة المرور غير صحيحة",
-      "notAdmin": "هذا الحساب لا يملك صلاحية الدخول إلى لوحة الإدارة"
+      "notAdmin": "هذا الحساب لا يملك صلاحية الدخول إلى لوحة الإدارة",
+      "sessionExpired": "انتهت الجلسة، سجّل الدخول مرة أخرى.",
+      "unauthenticated": "انتهت الجلسة، سجّل الدخول مرة أخرى."
     }
   },
   "validation": {
     "emailRequired": "أدخل البريد الإلكتروني",
     "emailInvalid": "البريد الإلكتروني غير صالح",
-    "passwordRequired": "أدخل كلمة المرور"
+    "passwordRequired": "أدخل كلمة المرور",
+    "failed": "تحقّق من البيانات المدخلة.",
+    "required": "هذا الحقل مطلوب.",
+    "blank": "هذا الحقل مطلوب.",
+    "null": "هذا الحقل مطلوب.",
+    "minLength": "القيمة قصيرة جداً.",
+    "maxLength": "القيمة طويلة جداً.",
+    "invalidChoice": "اختيار غير صالح.",
+    "invalid": "قيمة غير صالحة."
   },
   "errors": {
     "network": "تعذّر الاتصال بالخادم، تحقّق من الإنترنت",
     "server": "حدث خطأ في الخادم، حاول مرة أخرى",
     "notFound": "غير موجود",
     "rateLimited": "محاولات كثيرة، انتظر قليلاً ثم حاول مجدداً",
-    "loadFailed": "تعذّر تحميل البيانات"
+    "loadFailed": "تعذّر تحميل البيانات",
+    "rateLimitedFor": "محاولات كثيرة، حاول مرة أخرى بعد {time}.",
+    "badRequest": "طلب غير صالح، حاول مرة أخرى.",
+    "forbidden": "غير مسموح لك بهذا الإجراء.",
+    "methodNotAllowed": "طلب غير صالح، حاول مرة أخرى."
   },
   "common": {
     "retry": "إعادة المحاولة",
+    "genericError": "حدث خطأ، حاول مرة أخرى.",
     "prev": "السابق",
     "next": "التالي"
   },
@@ -78,5 +93,10 @@
       "count": "{count, plural, one {طالب واحد} two {طالبان} few {# طلاب} many {# طالباً} other {# طالب}}",
       "page": "صفحة {page} من {pages}"
     }
+  },
+  "time": {
+    "seconds": "{count, plural, one {ثانية واحدة} two {ثانيتين} few {# ثوانٍ} many {# ثانية} other {# ثانية}}",
+    "minutes": "{count, plural, one {دقيقة واحدة} two {دقيقتين} few {# دقائق} many {# دقيقة} other {# دقيقة}}",
+    "hours": "{count, plural, one {ساعة واحدة} two {ساعتين} few {# ساعات} many {# ساعة} other {# ساعة}}"
   }
 }

@@ -106,7 +106,7 @@ export function SignupsChart() {
                 </g>
               ))}
               {points.map((p, i) =>
-                i % labelEvery === 0 || i === points.length - 1 ? (
+                (i % labelEvery === 0 && points.length - 1 - i >= labelEvery / 2) || i === points.length - 1 ? (
                   <text key={p.date} x={x(i)} y={H - 8} textAnchor={i === 0 ? 'start' : i === points.length - 1 ? 'end' : 'middle'} className="fill-muted-foreground text-[11px]">
                     {formatDate(locale, p.date, { day: 'numeric', month: 'short' })}
                   </text>

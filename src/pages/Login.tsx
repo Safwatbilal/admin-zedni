@@ -6,6 +6,7 @@ import { Button } from '@/components/ui/button'
 import { Form, FormControl, FormField, FormItem, FormLabel, FormMessage } from '@/components/ui/form'
 import { Input } from '@/components/ui/input'
 import { ApiError } from '@/lib/api'
+import { errorText } from '@/lib/error-text'
 import { useT } from '@/lib/i18n'
 import { PasswordInput } from '@/module/auth/components/PasswordInput'
 import { useLoginMutation } from '@/module/auth/hook'
@@ -24,7 +25,10 @@ export default function Login() {
       const code = error instanceof ApiError ? error.code : 'errors.server'
       if (code === 'auth.errors.notAdmin') form.setError('email', { message: code })
       else if (code === 'auth.errors.invalidCredentials') form.setError('password', { message: code })
-      else setFormError(code)
+      // validation.failed: each field's key goes under its input (e.g. email → validation.emailInvalid)
+      else if (error instanceof ApiError && Object.keys(error.fields).length)
+        for (const [name, key] of Object.entries(error.fields)) form.setError(name as keyof LoginValues, { message: key })
+      else setFormError(errorText(t, error))
     },
   })
 
