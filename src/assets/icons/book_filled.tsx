@@ -1,0 +1,9 @@
+import type { SVGProps } from 'react';
+
+export const BookFilled = (props: SVGProps<SVGSVGElement>) => (
+  <svg viewBox="0 0 48 48" fill="currentColor" xmlns="http://www.w3.org/2000/svg" {...props}>
+    <path d="M42.5 8H41V6.5C41 5.671 40.328 5 39.5 5H30C27.545 5 25.369 6.191 24 8.019C22.631 6.191 20.455 5 18 5H8.5C7.672 5 7 5.671 7 6.5V8H5.5C4.672 8 4 8.672 4 9.5V40.5C4 41.328 4.672 42 5.5 42H42.5C43.328 42 44 41.328 44 40.5V9.5C44 8.672 43.328 8 42.5 8ZM10 8H18C20.481 8 22.5 10.019 22.5 12.5V34.5C22.5 35.329 23.172 36 24 36C24.828 36 25.5 35.329 25.5 34.5V12.5C25.5 10.019 27.519 8 30 8H38V36H30C27.574 36 25.384 37.176 24 39.032C22.616 37.176 20.426 36 18 36H10V8Z"/>
+  </svg>
+);
+
+export default BookFilled;

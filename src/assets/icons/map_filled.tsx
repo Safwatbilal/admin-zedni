@@ -1,0 +1,9 @@
+import type { SVGProps } from 'react';
+
+export const MapFilled = (props: SVGProps<SVGSVGElement>) => (
+  <svg viewBox="0 0 48 48" fill="currentColor" xmlns="http://www.w3.org/2000/svg" {...props}>
+    <path d="M17 8.73697L6.618 16.287C6.229 16.569 6 17.02 6 17.5V38.5C6 39.064 6.316 39.581 6.819 39.837C7.034 39.946 7.268 40 7.5 40C7.812 40 8.121 39.903 8.382 39.713L17 33.446V8.73697ZM28 14.554L20 8.73697V33.446L28 39.263V14.554ZM41.181 8.16297C40.678 7.90697 40.074 7.95496 39.618 8.28696L31 14.554V39.263L41.382 31.713C41.771 31.431 42 30.98 42 30.5V9.49996C42 8.93596 41.684 8.41897 41.181 8.16297Z"/>
+  </svg>
+);
+
+export default MapFilled;
