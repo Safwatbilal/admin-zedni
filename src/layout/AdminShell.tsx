@@ -7,9 +7,16 @@ import { cn } from '@/lib/utils'
 import { useLogout } from '@/module/auth/hook'
 import { useAuthStore } from '@/module/auth/store/auth-store'
 
-const NAV: { to: string; label: string; icon: iconName }[] = [{ to: '/students', label: 'nav.students', icon: 'users_outlined' }]
+const NAV: { to: string; label: string; icon: iconName }[] = [
+  { to: '/students', label: 'nav.students', icon: 'users_outlined' },
+  { to: '/codes', label: 'nav.codes', icon: 'cart_outlined' },
+  { to: '/prices', label: 'nav.prices', icon: 'bundle_outlined' },
+  { to: '/discounts', label: 'nav.discounts', icon: 'tag_outlined' },
+  { to: '/ads', label: 'nav.ads', icon: 'announcement_outlined' },
+  { to: '/exam-dates', label: 'nav.examDates', icon: 'hourglass_outlined' },
+]
 
-/** Side rail on the start side + the page. One section for now (students). */
+/** Side rail on the start side + the page. */
 export default function AdminShell() {
   const t = useT()
   const logout = useLogout()
